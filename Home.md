@@ -2,8 +2,12 @@
 
 Our application is a question bank bank which will be used by lectures to create question papers
 
-![](https://github.com/Proud-Sachinda/Segfault/blob/master/draft/images/qs.PNG)
 
+## Create a new question page
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/draft/images/qs1.PNG)
 
+## Types of questions
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/draft/images/qs2.PNG)
+
+## A question pool
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/draft/images/qs.PNG)
