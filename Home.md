@@ -14,4 +14,4 @@ Our application is web based and will be able to allow lecturers drag and drop q
 ### A question pool
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/draft/images/qs.PNG)
 
-#Architexture
+### Architecture
