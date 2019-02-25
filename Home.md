@@ -2,6 +2,8 @@
 
 Our application is a question bank bank which will be used by lectures to create question papers
 
+Our application will be able to allow lecturers drag and drop questions onto a canvas and once completed, export that to pdf. Lecturers will also be able to create questions, categorize questions as Easy, Medium or Hard, edit existing questions to create a variant of that question as a new question, keep track of when last and how many times a question or its variant was asked and last 
+
 ## Below is a draft of how the application should be
 ### Create a new question page
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/draft/images/qs1.PNG)
