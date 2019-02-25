@@ -14,4 +14,5 @@ Our application is web based and will be able to allow lecturers drag and drop q
 ### A question pool
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/draft/images/qs.PNG)
 
-### Architecture
+## Architecture
+Our application will use a Client-Server model where the server will hold our website and database. Our database will store all the questions created, courses and  lecturer credentials which will be linked to the Wits Sakai System. On our start page lecturers will be prompted for their credentials and upon validation directed to a page where they have a choice... 
