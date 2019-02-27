@@ -23,5 +23,5 @@ Our application will use a Client-Server model where the server will hold our we
 
 ## Activity Diagrams
 ### Create Course
-![](https://drive.google.com/file/d/1a2DKPRX07hRiEfyadZEQLMHOrxJ-cRxG/view?usp=sharing)
+
 
