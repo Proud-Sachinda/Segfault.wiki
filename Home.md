@@ -25,4 +25,10 @@ Our application will use a Client-Server model where the server will hold our we
 ### Create Question
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/createquestion.jpg)
 
+### Create Course
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/Untitled%20Diagram.jpg)
+
+### Updating Question/ Create Variant
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/UpdateOrCreateVariant.jpg)
+
 
