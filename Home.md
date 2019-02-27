@@ -22,6 +22,7 @@ Our application will use a Client-Server model where the server will hold our we
 
 
 ## Activity Diagrams
-### Create Course
+### Create Question
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/createquestion.jpg)
 
 
