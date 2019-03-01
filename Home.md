@@ -32,3 +32,5 @@ Our application will use a Client-Server model where the server will hold our we
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/UpdateOrCreateVariant.jpg)
 
 
+## Database Schema
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/ERD.jpg)
