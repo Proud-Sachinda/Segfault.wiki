@@ -6,7 +6,7 @@ Our application is web based and will be able to allow lecturers to drag and dro
 
 ## Below is a draft of how the application should be
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/IMG-20190223-WA0000.jpg)
-![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/IMG-20190311-WA0015.jpg)
+
 
 
 ### Types of questions
