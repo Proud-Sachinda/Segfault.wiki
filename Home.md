@@ -5,8 +5,9 @@ Our application is a question bank  which will be used by lectures to create que
 Our application is web based and will be able to allow lecturers to drag and drop questions onto a canvas and once completed, export that to pdf. Lecturers will also be able to create questions, categorize questions as easy, medium or hard, edit existing questions to create a variant of that question as a new question, keep track of when last and how many times a question or its variant was asked and lastly leave space for an answer and record that answer. There will be three type of questions namely multiple choice, written questions and programming questions. Lecturers will be able to create courses too.
 
 ## Below is a draft of how the application should be
-### Create a new question page
-![Create a new question images here](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/1.PNG)
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/IMG-20190223-WA0000.jpg)
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/IMG-20190311-WA0015.jpg)
+
 
 ### Types of questions
 ![Types of question image here](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/2.PNG)
