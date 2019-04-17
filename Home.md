@@ -25,8 +25,8 @@ Our application will use a Layered Architexture model where our presentation lay
 ### Deployment Diagram
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/DeploymentDiagram.jpg)
 
-
-
+## Use Case Diagram
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/Use%20Case%20Diagram.jpg)
 
 ## Activity Diagrams
 ### Create Question
