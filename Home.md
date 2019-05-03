@@ -1,6 +1,8 @@
 # Welcome to the Segfault wiki!
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/Logo.PNG)
 
 Our application is a question bank  which will be used by lectures to create question papers.
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/logo1.PNG)
 
 Our application is web based and will be able to allow lecturers to drag and drop questions onto a canvas and once completed, export that to pdf. Lecturers will also be able to create questions, categorize questions as easy, medium or hard, edit existing questions to create a variant of that question as a new question, keep track of when last and how many times a question or its variant was asked and lastly leave space for an answer and record that answer. There will be three type of questions namely multiple choice, written questions and programming questions. Lecturers will be able to create courses too.
 
