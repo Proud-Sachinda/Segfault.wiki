@@ -31,6 +31,9 @@ Our application will use a Layered Architexture model where our presentation lay
 ### Communication Diagram
 ![](https://github.com/Proud-Sachinda/Segfault/blob/4f172653a517d012a6937a969593d15a59ff3320/Extra%20Resources/images/Untitled%20Diagram.jpg)
 
+### Package Diagram
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/package%20diagram.jpg)
+
 ## Use Case Diagram
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/Use%20Case%20Diagram.jpg)
 
