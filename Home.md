@@ -17,7 +17,7 @@ Our application is web based and will be able to allow lecturers to drag and dro
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/mockup3.png)
 
 ### A question pool
-![Question pool image here](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/0.PNG)
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/mockup4.JPG)
 
 ## Architecture
 Our application will use a Layered Architexture model where our presentation layer is utilised by the Vaadin framework. In our Business layer we have the logic of the system itself which is also tied to external components (Latex and pdf) which will be used by the system to generate and edit test papers. In our persistance layer we have the JDBC driver which connects our application to our database which is being hosted on Postgres. Lastly is our database layer which consists of our Postgres database which stores all our data.
