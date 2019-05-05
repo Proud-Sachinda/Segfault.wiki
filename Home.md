@@ -12,7 +12,9 @@ Our application is web based and will be able to allow lecturers to drag and dro
 
 
 ### Types of questions
-![Types of question image here](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/2.PNG)
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/MockUp1.JPG)
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/MockUp2.JPG)
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/mockup3.png)
 
 ### A question pool
 ![Question pool image here](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/0.PNG)
