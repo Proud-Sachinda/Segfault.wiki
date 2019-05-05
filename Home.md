@@ -53,4 +53,4 @@ Our application will use a Layered Architexture model where our presentation lay
 
 ## Database Schema
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/ERD.jpg)
-## Overall architecture of the application
+
