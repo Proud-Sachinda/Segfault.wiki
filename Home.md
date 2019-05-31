@@ -51,6 +51,9 @@ Our application will use a Layered Architexture model where our presentation lay
 ### Updating Question/ Create Variant
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/UpdateOrCreateVariant.jpg)
 
+### Export Test
+![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/ActivityDiagramExport.jpg)
+
 ## Database Schema
 ![](https://github.com/Proud-Sachinda/Segfault/blob/master/Extra%20Resources/images/ERD.jpg)
 
